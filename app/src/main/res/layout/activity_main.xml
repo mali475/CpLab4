@@ -1,0 +1,125 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:padding="16dp">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:gravity="start">
+
+        <TextView
+            android:id="@+id/q1"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Q1. What is the national language of Pakistan?"
+            android:textSize="18sp"
+            android:layout_marginTop="12dp" />
+
+        <RadioGroup
+            android:id="@+id/options1"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical">
+            <RadioButton android:id="@+id/q1_option1" android:text="Urdu" />
+            <RadioButton android:id="@+id/q1_option2" android:text="English" />
+            <RadioButton android:id="@+id/q1_option3" android:text="Persian" />
+            <RadioButton android:id="@+id/q1_option4" android:text="German" />
+        </RadioGroup>
+
+        <TextView
+            android:id="@+id/q2"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Q2. Who is the founder of Pakistan?"
+            android:textSize="18sp"
+            android:layout_marginTop="16dp" />
+
+        <RadioGroup
+            android:id="@+id/options2"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical">
+            <RadioButton android:id="@+id/q2_option1" android:text="Allama Iqbal" />
+            <RadioButton android:id="@+id/q2_option2" android:text="Liaquat Ali Khan" />
+            <RadioButton android:id="@+id/q2_option3" android:text="Quaid-e-Azam Muhammad Ali Jinnah" />
+            <RadioButton android:id="@+id/q2_option4" android:text="Sir Syed Ahmed Khan" />
+        </RadioGroup>
+
+        <TextView
+            android:id="@+id/question3"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Q3. What is the capital of Pakistan?"
+            android:textSize="18sp"
+            android:layout_marginTop="16dp" />
+
+        <RadioGroup
+            android:id="@+id/options3"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical">
+            <RadioButton android:id="@+id/q3_option1" android:text="Lahore" />
+            <RadioButton android:id="@+id/q3_option2" android:text="Karachi" />
+            <RadioButton android:id="@+id/q3_option3" android:text="Islamabad" />
+            <RadioButton android:id="@+id/q3_option4" android:text="Quetta" />
+        </RadioGroup>
+
+        <TextView
+            android:id="@+id/q4"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Q4. What is the national sport of Pakistan?"
+            android:textSize="18sp"
+            android:layout_marginTop="16dp" />
+
+        <RadioGroup
+            android:id="@+id/options4"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical">
+            <RadioButton android:id="@+id/q4_option1" android:text="Cricket" />
+            <RadioButton android:id="@+id/q4_option2" android:text="Hockey" />
+            <RadioButton android:id="@+id/q4_option3" android:text="Football" />
+            <RadioButton android:id="@+id/q4_option4" android:text="Tennis" />
+        </RadioGroup>
+
+        <TextView
+            android:id="@+id/question5"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Q5. What is the national flower of Pakistan?"
+            android:textSize="18sp"
+            android:layout_marginTop="16dp" />
+
+        <RadioGroup
+            android:id="@+id/options5"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical">
+            <RadioButton android:id="@+id/q5_option1" android:text="Tulip" />
+            <RadioButton android:id="@+id/q5_option2" android:text="Rose" />
+            <RadioButton android:id="@+id/q5_option3" android:text="Jasmine" />
+            <RadioButton android:id="@+id/q5_option4" android:text="Sunflower" />
+        </RadioGroup>
+
+        <Button
+            android:id="@+id/submit"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Submit"
+            android:layout_marginTop="24dp"
+            android:padding="10dp" />
+
+        <TextView
+            android:id="@+id/scoreText"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text=""
+            android:textSize="20sp"
+            android:layout_marginTop="16dp" />
+
+    </LinearLayout>
+</ScrollView>
